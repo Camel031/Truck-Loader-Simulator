@@ -1,22 +1,22 @@
-# Pro 貨車疊貨模擬器
+# Truck Loader Simulator
 
 A 3D truck loading simulator built with Streamlit. Input cargo dimensions and quantities to visualize optimal packing arrangements with interactive 3D and engineering 2D views.
 
-**Live Demo:** https://truck-loader-simulator.streamlit.app
+Live demo: https://truck-loader-simulator.streamlit.app
 
----
+The UI is in Traditional Chinese (app title: 貨車疊貨模擬器). I built it to plan how stage and AV equipment fits into a truck before load-in.
 
 ## Features
 
-- **3D Interactive View** — rotate and inspect the packing result via Plotly
-- **Engineering 2D Views** — top / side / rear orthographic drawings via Matplotlib
+- **3D Interactive View**: rotate and inspect the packing result via Plotly
+- **Engineering 2D Views**: top / side / rear orthographic drawings via Matplotlib
 - **Three Packing Modes**
-  - **Strict** — same-type stacking only, grouped by item ID
-  - **Mixed** — height-first sorting, no cross-type stacking
-  - **Extreme** — all 6 orientations allowed, cross-type stacking enabled
-- **Auto Escalation** — automatically runs Mixed → Extreme if items remain unpacked
-- **CSV Import / Export** — upload custom cargo lists; download blank template
-- **Truck Presets** — save, rename, and delete custom truck size presets
+  - **Strict**: same-type stacking only, grouped by item ID
+  - **Mixed**: height-first sorting, no cross-type stacking
+  - **Extreme**: all 6 orientations allowed, cross-type stacking enabled
+- **Auto Escalation**: automatically runs Mixed → Extreme if items remain unpacked
+- **CSV Import / Export**: upload custom cargo lists; download blank template
+- **Truck Presets**: save, rename, and delete custom truck size presets
 
 ## Screenshot
 
@@ -49,8 +49,8 @@ Upload a cargo list with the following columns:
 | 顏色 | hex string | Display color, e.g. `#FF6B6B` |
 
 Sample CSV files are included in the repo:
-- `real_cases.csv` — typical AV equipment scenario
-- `complex_test.csv` — 18-item stress test
+- `real_cases.csv`: typical AV equipment scenario
+- `complex_test.csv`: 18-item stress test
 
 ## Deploy to Streamlit Community Cloud
 
@@ -61,11 +61,11 @@ Sample CSV files are included in the repo:
 
 ## Tech Stack
 
-- [Streamlit](https://streamlit.io) — web UI framework
-- [Plotly](https://plotly.com/python/) — interactive 3D visualization
-- [Matplotlib](https://matplotlib.org) — 2D engineering drawings
-- [NumPy](https://numpy.org) — 3D occupancy grid for collision detection
-- [Pandas](https://pandas.pydata.org) — cargo data management
+- [Streamlit](https://streamlit.io): web UI framework
+- [Plotly](https://plotly.com/python/): interactive 3D visualization
+- [Matplotlib](https://matplotlib.org): 2D engineering drawings
+- [NumPy](https://numpy.org): 3D occupancy grid for collision detection
+- [Pandas](https://pandas.pydata.org): cargo data management
 
 ## Algorithm
 
